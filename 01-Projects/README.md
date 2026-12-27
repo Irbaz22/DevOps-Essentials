@@ -59,14 +59,14 @@ The app is split into independent services, and delivery is automated.
 ## 4. What Myntra actually uses
 Research method: I used an AI tool to find public sources, then checked them myself.
 
-| Claim | Source | Checked by me |
-| --- | --- | --- |
-| CI/CD with Jenkins, Git, GitHub Actions, Maven (engineer profile) | [add URL] | [yes/no] |
-| Docker, Kubernetes, Helm | [add URL] | [yes/no] |
-| Terraform, Ansible (SRE job post) | [add URL] | [yes/no] |
-| Prometheus, Grafana, ELK, CloudWatch | [add URL] | [yes/no] |
-| SonarQube, Trivy | [add URL] | [yes/no] |
-| Artifactory, Nexus | [add URL] | [yes/no] |
+| On internet |
+| --- |
+| CI/CD with Jenkins, Git, GitHub Actions, Maven |
+| Docker, Kubernetes, Helm |
+| Terraform, Ansible (SRE job post) |
+| Prometheus, Grafana, ELK, CloudWatch |
+| SonarQube, Trivy |
+| Artifactory, Nexus |
 
 Public profiles and job posts show tools one person or team used. They don't prove what the whole company runs today.
 
