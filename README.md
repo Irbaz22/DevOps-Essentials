@@ -17,3 +17,5 @@ DevOps is Development and Operations working as one team to automate software de
 | 3-7 | Remaining modules | Pending |
 
 ## Repository Structure
+DevOps-Essentials/  ├── 01-DevOps-Fundamentals/ Session 1 notes 
+                    └── 01-Projects/ Session 1 assignment
