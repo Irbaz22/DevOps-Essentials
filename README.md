@@ -13,7 +13,7 @@ DevOps is Development and Operations working as one team to automate software de
 | Session | Topic | Status |
 | --- | --- | --- |
 | 1 | Introduction to DevOps | Complete |
-| 2 | Source Control | Next |
+| 2 | Source Control (Git and GitHub) | Complete |
 | 3-7 | Remaining modules | Pending |
 
 ## Repository Structure
