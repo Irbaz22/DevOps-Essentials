@@ -1,0 +1,85 @@
+# Git Basics in 15 Minutes
+
+Personal project
+**Practice guide:** freeCodeCamp, "What is Git and how to use it"
+**Time:** 15 minutes
+
+## Goal
+Create a repository, track changes, branch, merge, and push to GitHub.
+
+## Environment
+- Windows 11, Git Bash
+- Git (check with `git --version`)
+- A GitHub account and VS Code
+
+## Steps
+
+### 1. Create the repo
+```bash
+mkdir git-basics-demo
+cd git-basics-demo
+git init
+echo "Git tracks every change to my files." > notes.txt
+```
+Create this folder outside any other Git repo, or the histories will mix.
+
+### 2. First commit
+```bash
+git status
+git add .
+git commit -m "Add notes.txt"
+```
+`git status` shows `notes.txt` as untracked. After `git add` it is staged. After `git commit` it is saved in history.
+
+### 3. Change a file and review it
+```bash
+echo "A commit is a snapshot." >> notes.txt
+git diff
+git add .
+git commit -m "Add second note"
+```
+`git diff` shows the change before you commit it.
+
+### 4. Branch and merge
+```bash
+git switch -c dev
+echo "git init, add, commit, branch, merge, push" > commands.txt
+git add .
+git commit -m "Add commands.txt"
+git switch main
+git merge dev
+```
+You must commit on `dev` before you merge. A merge only moves commits.
+
+### 5. Push to GitHub
+1. On GitHub, create an empty public repo named `git-basics-demo`.
+2. Run:
+```bash
+git remote add origin https://github.com/Irbaz22/git-basics-demo.git
+git branch -M main
+git push -u origin main
+```
+3. Sign in through the browser when asked.
+
+## Check it worked
+```bash
+git log --oneline
+git branch -vv
+```
+- [ADD OUTPUT of `git log --oneline`]
+- [ADD SCREENSHOT of the GitHub repo showing `notes.txt` and `commands.txt`]
+
+## Problems I hit
+Replace these with what actually happened to you in this project.
+
+| Problem | Fix |
+| --- | --- |
+| [CONFIRM] `git merge dev` said "Already up to date" | I had not committed `commands.txt` on `dev`. I committed it, then merged. |
+| [CONFIRM] Push rejected with `fetch first` | `git pull --rebase origin main`, then `git push -u origin main` |
+| [CONFIRM] `remote origin already exists` | `git remote set-url origin <url>` |
+
+## What I learned
+- Run `git status` before each commit.
+- A merge needs committed work on the branch.
+- Pull before you push to a repo that already has commits.
+- Check the branch name with `git branch` (`main`, not `master`).
